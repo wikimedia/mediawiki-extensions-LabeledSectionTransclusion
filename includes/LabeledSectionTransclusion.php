@@ -248,11 +248,11 @@ class LabeledSectionTransclusion {
 		}
 
 		/**
-		 * @var $root PPNode
+		 * @var PPNode $root
 		 */
 		$root = $setup['root'];
 		/**
-		 * @var $newFrame PPFrame
+		 * @var PPFrame $newFrame
 		 */
 		$newFrame = $setup['newFrame'];
 		$beginRegex = $setup['beginRegex'];
@@ -339,11 +339,11 @@ class LabeledSectionTransclusion {
 		}
 
 		/**
-		 * @var $root PPNode
+		 * @var PPNode $root
 		 */
 		$root = $setup['root'];
 		/**
-		 * @var $newFrame PPFrame
+		 * @var PPFrame $newFrame
 		 */
 		$newFrame = $setup['newFrame'];
 		$beginRegex = $setup['beginRegex'];
