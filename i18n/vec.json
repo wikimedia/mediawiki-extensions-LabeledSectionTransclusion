@@ -1,8 +1,12 @@
 {
 	"@metadata": {
 		"authors": [
-			"Candalua"
+			"Candalua",
+			"Vajotwo"
 		]
 	},
-	"lst-desc": "Zonta le funzion <code>#lst</code> e <code>#lstx</code> e el tag <code>&lt;section&gt;</code> consentendo l'inclusion de le sezion de testo cussì indicà"
+	"lst-extensionname": "Transclusion&shy;de sesion&shy;etichetàe",
+	"lst-desc": "Zonta le funzion <code>#lst</code> e <code>#lstx</code> e el tag <code>&lt;section&gt;</code> consentendo l'inclusion de le sezion de testo cussì indicà",
+	"lst-invalid-section-category": "Pàjine che transclude sesion che no existe",
+	"lst-invalid-section-category-desc": "Ła pàjina ła dòpara na funsion de’l parser #lst o #lsth che fa referensa a na sesion che no ła existe inte ła pàjina indicà."
 }
