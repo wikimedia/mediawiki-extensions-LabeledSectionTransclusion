@@ -1,8 +1,11 @@
 {
 	"@metadata": {
 		"authors": [
-			"Dani"
+			"Dani",
+			"Dj"
 		]
 	},
-	"lst-desc": "<code>#lst</code> és <code>#lstx</code> függvények használata, valamint <code>&lt;section&gt;</code> tag szöveg adott részeink beillesztéséhez"
+	"lst-desc": "<code>#lst</code> és <code>#lstx</code> függvények használata, valamint <code>&lt;section&gt;</code> tag szöveg adott részeink beillesztéséhez",
+	"lst-invalid-section-category": "Nem létező szakaszokat beillesztő lapok",
+	"lst-invalid-section-category-desc": "A lap olyan #lst vagy #lsth értelmezőfüggvényt használ, amely az adott lapon nem létező szakaszra hivatkozik."
 }
