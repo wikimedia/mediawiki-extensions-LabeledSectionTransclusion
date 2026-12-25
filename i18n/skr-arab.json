@@ -1,0 +1,10 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"lst-desc": "<code>#lst</code> تے <code>#lstx</code> فنکشن تے <code>&lt;section&gt;</code> ٹیگ پائیندا ہے، متن دے نشان زد حصیاں کوں ٹرانسکلوڈ کرݨ دے قابل بݨیندا ہے",
+	"lst-invalid-section-category": "غیر موجود حصے ٹرانسکلوڈ کرݨ آلے صفحے",
+	"lst-invalid-section-category-desc": "صفحہ ہک #lst یا #lsth پارسر فنکشن ورتیندا ہے جیہڑا ہک ایہجے حصے دا حوالہ ݙیندا ہے جیہڑا ݙتے صفحے تے موجود نئیں۔"
+}
